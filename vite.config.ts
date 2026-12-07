@@ -4,7 +4,6 @@ import { defineConfig } from 'vite-plus'
 
 const ignorePatterns = await generateIgnorePatterns(import.meta.dirname)
 
-// oxlint-disable-next-line import/no-default-export -- Vite+ loads the module default.
 export default defineConfig({
   fmt: {
     arrowParens: 'always',
