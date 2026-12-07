@@ -29,7 +29,7 @@ stdenv.mkDerivation (finalAttrs: {
     inherit (finalAttrs) pname version src;
     inherit pnpm;
     fetcherVersion = 4;
-    hash = "sha256-rQWDpzMZ31PRIgNt97BeFKMgIK4EMJlNszWbegZUpYw=";
+    hash = "sha256-W8gKyYD59oUUnP1ZBKofO3Gh/Yc0xr3vsbSR2QQMzzA=";
   };
   nativeBuildInputs = [
     nodejs_26

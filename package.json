@@ -21,6 +21,9 @@
   "scripts": {
     "bin": "vp exec node src/main.ts"
   },
+  "dependencies": {
+    "effect": "^4.2.0"
+  },
   "devDependencies": {
     "@totto2727/gitignore-patterns": "^0.1.0",
     "@totto2727/oxlint": "^0.2.0",
