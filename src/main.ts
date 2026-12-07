@@ -1,8 +1,7 @@
 #!/usr/bin/env node
-// oxlint-disable-next-line rules/no-node-imports -- This Node.js CLI writes the greeting to standard output.
-import { stdout } from 'node:process'
+import { Console, Effect } from 'effect'
 
 import { greet } from './greet.ts'
 
-stdout.write(`${greet()}
-`)
+// oxlint-disable-next-line rules/no-effect-runtime-run -- Top-level CLI entrypoint executes the greeting effect.
+Effect.runSync(Console.log(greet()))

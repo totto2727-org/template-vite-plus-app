@@ -30,6 +30,7 @@ export default defineConfig({
     { clean: true, entry: ['src/main.ts'], format: ['esm'], name: 'npm', platform: 'node' },
     {
       clean: true,
+      deps: { alwaysBundle: [/^(?!node:)/u], onlyBundle: false },
       entry: ['src/main.ts'],
       exe: { fileName: 'project' },
       format: ['esm'],
